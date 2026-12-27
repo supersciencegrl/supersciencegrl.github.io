@@ -156,6 +156,54 @@ a.table-link {
   font-size: 0.9rem;
 }
 
+/* Location filter (sidebar) */
+#locBtnContainer {
+  margin: auto;
+  display: block;
+  position: static;
+  padding: 1px;
+  overflow: hidden;
+}
+
+#insideLocBtnContainer {
+  float: left;
+}
+
+/* Sub-regions: indented under their parent, joined by a thin vertical line */
+.btnFilterGroup {
+  float: left;
+  clear: left;
+  width: calc(100% - 0.9rem);
+  margin-left: 0.9rem;
+  padding-left: 0.5rem;
+  border-left: 1px solid #808080;
+}
+.btnFilterGroup .btnFilter {
+  font-size: 0.8rem;
+}
+
+/* "Show online events" checkbox, under the location list */
+.online-toggle {
+  display: block;
+  clear: left;
+  margin: 0.6rem 0 0.4rem 5px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.online-toggle input {
+  margin-right: 0.3em;
+  vertical-align: -1px;
+  accent-color: #2299D4;
+  cursor: pointer;
+}
+.online-toggle.disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.online-toggle.disabled input {
+  cursor: not-allowed;
+}
+
 #checkboxes {
   display: block;
   margin: auto;
@@ -319,6 +367,21 @@ a.table-link {
     transform: rotateX(-90deg);
     transform-origin: top center;
     opacity: 0;
+  }
+  #location-select-div label {
+    margin: 0 0.5em 0 0;
+  }
+  #location-select-div select {
+    max-width: 100%;
+    padding: 2px 4px;
+    border: 1px solid #808080;
+    border-radius: 3px;
+    background-color: white;
+    font-size: 1em;
+  }
+  #location-select-div .online-toggle {
+    margin: 0.4em 0 0 0;
+    font-size: 1em;
   }
 }
 /* End of mobile devices */
