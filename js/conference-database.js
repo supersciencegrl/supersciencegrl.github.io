@@ -11,12 +11,16 @@ const UK_CLASSES = ["lUK", "lLondon", "lNEng", "lMidlands", "lSEng", "lScotland"
 const USA_CLASSES = ["lWUSA", "lEUSA", "lCUSA", "lSUSA"];
 const LOCATIONS = {
 	"europe": {label: "Europe", classes: ["lWEur", "lNEur", "lEEur", ...UK_CLASSES]},
+	"northern-europe": {label: "Nordics", classes: ["lNEur"]},
 	"western-europe": {label: "Western Europe", classes: ["lWEur"]},
-	"northern-europe": {label: "Northern Europe", classes: ["lNEur"]},
 	"eastern-southern-europe": {label: "Eastern & Southern Europe", classes: ["lEEur"]},
 	"uk": {label: "UK", classes: UK_CLASSES},
 	"north-america": {label: "North America", classes: ["lNA", ...USA_CLASSES]},
 	"usa": {label: "Mainland USA", classes: USA_CLASSES},
+	"western-usa": {label: "Western USA", classes: ["lWUSA"]},
+	"eastern-usa": {label: "Eastern USA", classes: ["lEUSA"]},
+	"central-usa": {label: "Central USA", classes: ["lCUSA"]},
+	"southern-usa": {label: "Southern USA", classes: ["lSUSA"]},
 	"south-america": {label: "South America", classes: ["lSA"]},
 	"africa": {label: "Africa", classes: ["lAfrica"]},
 	"asia": {label: "Asia & Middle East", classes: ["lAsia"]},
@@ -245,6 +249,13 @@ function directLinkToSubset() {
 * @param {string} location - Current location key, or "".
 */
 function updateFilterControls(topic, location) {
+	// Open a sidebar section if its filter is in use
+	if (topic) {
+		document.getElementById("topic-filter-section").open = true;
+	}
+	if (location) {
+		document.getElementById("location-filter-section").open = true;
+	}
 	document.querySelectorAll("#insideBtnContainer .btnFilter").forEach((button) => {
 		const isActive = (button.dataset.topic || "") === topic;
 		button.classList.toggle("activeFilter", isActive);

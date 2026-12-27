@@ -214,12 +214,16 @@
 									<select id="location-select" onchange="applyLocationFilterMobile(this.value)">
 										<option value="">All locations</option>
 										<option value="europe">Europe</option>
+										<option value="northern-europe">&nbsp;&nbsp;&nbsp;Nordics</option>
 										<option value="western-europe">&nbsp;&nbsp;&nbsp;Western</option>
-										<option value="northern-europe">&nbsp;&nbsp;&nbsp;Northern</option>
 										<option value="eastern-southern-europe">&nbsp;&nbsp;&nbsp;Eastern &amp; Southern</option>
 										<option value="uk">&nbsp;&nbsp;&nbsp;UK</option>
 										<option value="north-america">North America</option>
 										<option value="usa">&nbsp;&nbsp;&nbsp;Mainland USA</option>
+										<option value="western-usa">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Western</option>
+										<option value="eastern-usa">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eastern</option>
+										<option value="central-usa">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Central</option>
+										<option value="southern-usa">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Southern</option>
 										<option value="south-america">South America</option>
 										<option value="africa">Africa</option>
 										<option value="asia">Asia &amp; Middle East</option>
@@ -301,6 +305,11 @@
 												<!-- All locations:
 												lNA - North America
 												lWUSA, lEUSA, lCUSA, lSUSA - USA regions
+												  lWUSA: WA OR CA NV ID MT WY UT CO AK
+												  lEUSA: ME NH VT MA RI CT NY NJ PA DE MD DC
+												  lCUSA: ND SD NE KS MN IA MO WI IL IN MI OH
+												  lSUSA: VA WV KY TN NC SC GA FL AL MS AR LA OK TX NM AZ
+												  Hawaii: lNA only (not mainland USA)
 												lSA - South America
 												lAfrica - Africa
 												lAsia - Asia
@@ -815,7 +824,7 @@
 													<td class="column4">San Diego, CA, USA</td>
 												</tr>
 												
-												<tr class="body csynthesis cchembio cpharm cmedchem lSUSA">
+												<tr class="body csynthesis cchembio cpharm cmedchem lWUSA">
 													<td class="column1"><a class="table-link" href="https://mbcfconference.com/" target="_blank" rel="noopener">
 														Winter Conference on Medicinal &amp; Bioorganic Chemistry</a></td>
 													<td class="column2"><span class="no-wrap">31 Jan 2027</span></td>
@@ -1151,7 +1160,7 @@
 													<td class="column4">Dublin, Ireland</td>
 												</tr>
 												
-												<tr class="body cmat cphys ccomp cinorg lSUSA">
+												<tr class="body cmat cphys ccomp cinorg lEUSA">
 													<td class="column1"><a class="table-link" href="https://www.nist.gov/news-events/events/2027/02/6th-nist-quantum-matters-material-sciences-qmms-workshop" target="_blank" rel="noopener">
 														Quantum matters in materials science QMMS (workshop)</a></td>
 													<td class="column2"><span class="no-wrap">24 Feb 2027</span></td>
@@ -1759,7 +1768,7 @@
 													<td class="column4">Taipei, Taiwan</td>
 												</tr>
 												
-												<tr class="body ccomp cchembio lWUSA">
+												<tr class="body ccomp cchembio lSUSA">
 													<td class="column1"><a class="table-link" href="https://sites.google.com/rosettacommons.org/httym-wrc27/" target="_blank" rel="noopener">
 														How to train your model: Winter RosettaCon bootcamp/hackathon (ML for protein design)</a></td>
 													<td class="column2"><span class="no-wrap">28 Mar 2027</span></td>
@@ -1823,7 +1832,7 @@
 													<td class="column4">Ann Arbor, MI, USA</td>
 												</tr>
 												
-												<tr class="body cedu cprocess ccareers lWUSA">
+												<tr class="body cedu cprocess ccareers lSUSA">
 													<td class="column1"><a class="table-link" href="https://www.aiche.org/conferences/students-rocky-mountain-regional-conference/2027" target="_blank" rel="noopener">
 														AIChE Rocky Mountain student regional conference</a></td>
 													<td class="column2"><span class="no-wrap">02 Apr 2027</span></td>
@@ -1903,7 +1912,7 @@
 													<td class="column4">Manchester, UK</td>
 												</tr>
 												
-												<tr class="body cmat canal lEUSA">
+												<tr class="body cmat canal lWUSA">
 													<td class="column1"><a class="table-link" href="https://www.mrs.org/meetings-events/annual-meetings/2027-mrs-spring-meeting-exhibit" target="_blank" rel="noopener">
 														Materials Research Society MRS Annual Meeting</a></td>
 													<td class="column2"><span class="no-wrap">05 Apr 2027</span></td>
@@ -2023,7 +2032,7 @@
 													<td class="column4">Tuscaloosa, AL, USA</td>
 												</tr>
 												
-												<tr class="body csafety cenv canal cpolicy cchembio lSUSA">
+												<tr class="body csafety cenv canal cpolicy cchembio lEUSA">
 													<td class="column1"><a class="table-link" href="https://www.setac.org/discover-events/ems-event-calendar/chesapeake-potomac-regional-chapter-2027-annual-meeting.html" target="_blank" rel="noopener">
 														Society of Environmental Toxicology &amp; Chemistry SETAC Chesapeake-Potomac regional chapter annual meeting</a></td>
 													<td class="column2"><span class="no-wrap">09 Apr 2027</span></td>
@@ -2623,7 +2632,7 @@
 													<td class="column4">Edmonton, Canada</td>
 												</tr>
 												
-												<tr class="body cchembio canal lEUSA">
+												<tr class="body cchembio canal lSUSA">
 													<td class="column1"><a class="table-link" href="https://www.janelia.org/you-janelia/conferences/intelligent-microscopy-for-biological-discovery" target="_blank" rel="noopener">
 														Intelligent Microscopy for Biological Discovery</a></td>
 													<td class="column2"><span class="no-wrap">16 May 2027</span></td>
@@ -2631,7 +2640,7 @@
 													<td class="column4">Ashburn, VA, USA</td>
 												</tr>
 												
-												<tr class="body cmat lCUSA">
+												<tr class="body cmat lWUSA">
 													<td class="column1"><a class="table-link" href="https://engconf.org/conferences/materials-science-including-nanotechnology/ultra-high-temperature-ceramics-materials-for-extreme-environment-applications-vii/" target="_blank" rel="noopener">
 														Ultra-high temperature ceramics: Materials for extreme environment applications</a></td>
 													<td class="column2"><span class="no-wrap">16 May 2027</span></td>
@@ -4472,7 +4481,7 @@
 													<td class="column4">Cambridge, UK</td>
 												</tr>
 												
-												<tr class="body cprocess csafety lCUSA">
+												<tr class="body cprocess csafety lWUSA">
 													<td class="column1"><a class="table-link" href="https://www.aiche.org/conferences/annual-safety-ammonia-plants-and-related-facilities-symposium/2027" target="_blank" rel="noopener">
 														Annual Safety in Ammonia NH<sub>3</sub> Plants &amp; Related Facilities Symposium</a></td>
 													<td class="column2"><span class="no-wrap">12 Sep 2027</span></td>
@@ -4536,7 +4545,7 @@
 													<td class="column4">Lausanne, Switzerland</td>
 												</tr>
 												
-												<tr class="body canal cpolicy lSUSA">
+												<tr class="body canal cpolicy lEUSA">
 													<td class="column1"><a class="table-link" href="https://www.nist.gov/news-events/events/2027/09/nist-owm-fundamentals-metrology-seminar-class-2113-september-2027" target="_blank" rel="noopener">
 														NIST Fundamentals of metrology</a></td>
 													<td class="column2"><span class="no-wrap">13 Sep 2027</span></td>
@@ -4640,7 +4649,7 @@
 													<td class="column4">Cambridge, UK</td>
 												</tr>
 												
-												<tr class="body canal lSUSA">
+												<tr class="body canal lEUSA">
 													<td class="column1"><a class="table-link" href="https://www.nist.gov/news-events/events/2027/09/nist-owm-volume-metrology-seminar-class-2114-september-2027" target="_blank" rel="noopener">
 														NIST Volume metrology</a></td>
 													<td class="column2"><span class="no-wrap">20 Sep 2027</span></td>
@@ -4792,7 +4801,7 @@
 													<td class="column4">Virginia Beach, VA, USA</td>
 												</tr>
 												
-												<tr class="body cmat cprocess cenv lEUSA">
+												<tr class="body cmat cprocess cenv lWUSA">
 													<td class="column1"><a class="table-link" href="https://engconf.org/conferences/energy-technology/international-hydrogen-conference/" target="_blank" rel="noopener">
 														Intl Hydrogen Conference: Understanding hydrogen-materials interactions</a></td>
 													<td class="column2"><span class="no-wrap">03 Oct 2027</span></td>
@@ -5000,7 +5009,7 @@
 													<td class="column4">Loughborough, UK</td>
 												</tr>
 												
-												<tr class="body canal lSUSA">
+												<tr class="body canal lEUSA">
 													<td class="column1"><a class="table-link" href="https://www.nist.gov/news-events/events/2027/10/nist-owm-mass-metrology-seminar-class-2115-october-2027" target="_blank" rel="noopener">
 														NIST Mass metrology</a></td>
 													<td class="column2"><span class="no-wrap">25 Oct 2027</span></td>
@@ -5304,7 +5313,7 @@
 													<td class="column4">Lausanne, Switzerland</td>
 												</tr>
 
-												<tr class="body csafety cchembio lCUSA">
+												<tr class="body csafety cchembio lSUSA">
 													<td class="column1"><a class="table-link" href="https://www.toxicology.org/about/history/annualmeeting.asp" target="_blank" rel="noopener">
 														Society of Toxicology Annual Meeting &amp; ToxExpo</a></td>
 													<td class="column2"><span class="no-wrap">19 Mar 2028</span></td>
@@ -5576,7 +5585,7 @@
 													<td class="column4">Boston, MA, USA</td>
 												</tr>
 
-												<tr class="body csafety cenv canal lWUSA lNA">
+												<tr class="body csafety cenv canal lNA">
 													<td class="column1"><a class="table-link" href="https://www.setac.org/discover-events/ems-event-calendar/setac-north-america-50th-annual-meeting.html" target="_blank" rel="noopener">
 														Society of Environmental Toxicology &amp; Chemistry SETAC North America Annual Meeting</a></td>
 													<td class="column2"><span class="no-wrap">05 Nov 2029</span></td>
@@ -5724,70 +5733,80 @@
 
 				<!-- Topic filter buttons -->
 				<div class="sidebar-row">
-					<p class="sidebar-title">Filter by topic</p>
-					<div id="btnContainer">
-						<div id="insideBtnContainer">
-							<button class="btn btnFilter btn-block skinnyButton activeFilter" data-topic="" onclick="removeFilter()"><span class="pull-left">All</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="analytical" onclick="applyFilter('analytical')"><span class="pull-left">Analytical</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="automation" onclick="applyFilter('automation')"><span class="pull-left">Automation</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="business" onclick="applyFilter('business')"><span class="pull-left">Business</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="careers" onclick="applyFilter('careers')"><span class="pull-left">Careers</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="catalysis" onclick="applyFilter('catalysis')"><span class="pull-left">Catalysis</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="chembio" onclick="applyFilter('chembio')"><span class="pull-left">Chemical biology</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="comp" onclick="applyFilter('comp')"><span class="pull-left">Computational/data</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="diversity" onclick="applyFilter('diversity')"><span class="pull-left">Diversity</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="education" onclick="applyFilter('education')"><span class="pull-left">Education/outreach</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="environment" onclick="applyFilter('environment')"><span class="pull-left">Environment/fuels</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="formulation" onclick="applyFilter('formulation')"><span class="pull-left">Formulation/particle</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="history" onclick="applyFilter('history')"><span class="pull-left">History/philosophy</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="inorganic" onclick="applyFilter('inorganic')"><span class="pull-left">Inorganic/nano</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="mat" onclick="applyFilter('mat')"><span class="pull-left">Materials/polymers</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="medchem" onclick="applyFilter('medchem')"><span class="pull-left">Medicinal chemistry</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="pharm" onclick="applyFilter('pharm')"><span class="pull-left">Pharma &amp; new mods</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="physical" onclick="applyFilter('physical')"><span class="pull-left">Physical chemistry</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="process" onclick="applyFilter('process')"><span class="pull-left">Process</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="policy" onclick="applyFilter('policy')"><span class="pull-left">Regulation/policy</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="safety" onclick="applyFilter('safety')"><span class="pull-left">Safety</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-topic="synthesis" onclick="applyFilter('synthesis')"><span class="pull-left">Synthesis</span></button>
+					<details class="sidebar-collapse" id="topic-filter-section">
+						<summary class="sidebar-title">Filter by topic</summary>
+						<div id="btnContainer">
+							<div id="insideBtnContainer">
+								<button class="btn btnFilter btn-block skinnyButton activeFilter" data-topic="" onclick="removeFilter()"><span class="pull-left">All</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="analytical" onclick="applyFilter('analytical')"><span class="pull-left">Analytical</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="automation" onclick="applyFilter('automation')"><span class="pull-left">Automation</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="business" onclick="applyFilter('business')"><span class="pull-left">Business</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="careers" onclick="applyFilter('careers')"><span class="pull-left">Careers</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="catalysis" onclick="applyFilter('catalysis')"><span class="pull-left">Catalysis</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="chembio" onclick="applyFilter('chembio')"><span class="pull-left">Chemical biology</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="comp" onclick="applyFilter('comp')"><span class="pull-left">Computational/data</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="diversity" onclick="applyFilter('diversity')"><span class="pull-left">Diversity</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="education" onclick="applyFilter('education')"><span class="pull-left">Education/outreach</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="environment" onclick="applyFilter('environment')"><span class="pull-left">Environment/fuels</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="formulation" onclick="applyFilter('formulation')"><span class="pull-left">Formulation/particle</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="history" onclick="applyFilter('history')"><span class="pull-left">History/philosophy</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="inorganic" onclick="applyFilter('inorganic')"><span class="pull-left">Inorganic/nano</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="mat" onclick="applyFilter('mat')"><span class="pull-left">Materials/polymers</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="medchem" onclick="applyFilter('medchem')"><span class="pull-left">Medicinal chemistry</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="pharm" onclick="applyFilter('pharm')"><span class="pull-left">Pharma &amp; new mods</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="physical" onclick="applyFilter('physical')"><span class="pull-left">Physical chemistry</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="process" onclick="applyFilter('process')"><span class="pull-left">Process</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="policy" onclick="applyFilter('policy')"><span class="pull-left">Regulation/policy</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="safety" onclick="applyFilter('safety')"><span class="pull-left">Safety</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-topic="synthesis" onclick="applyFilter('synthesis')"><span class="pull-left">Synthesis</span></button>
 
-							<!-- Also update buttons at the top of the page -->
+								<!-- Also update buttons at the top of the page -->
 
+							</div>
 						</div>
-					</div>
 
+					</details>
 					<hr class="sidebar-hr" style="margin-top: 5px;">
 				</div>
 
 				<!-- Location filter buttons -->
 				<div class="sidebar-row">
-					<p class="sidebar-title">Filter by location</p>
-					<div id="locBtnContainer">
-						<div id="insideLocBtnContainer">
-							<button class="btn btnFilter btn-block skinnyButton activeFilter" data-location="" onclick="removeLocationFilter()"><span class="pull-left">All</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-location="europe" onclick="applyLocationFilter('europe')"><span class="pull-left">Europe</span></button>
-							<div class="btnFilterGroup" role="group" aria-label="Europe regions">
-								<button class="btn btnFilter btn-block skinnyButton" data-location="western-europe" onclick="applyLocationFilter('western-europe')"><span class="pull-left">Western</span></button>
-								<button class="btn btnFilter btn-block skinnyButton" data-location="northern-europe" onclick="applyLocationFilter('northern-europe')"><span class="pull-left">Northern</span></button>
-								<button class="btn btnFilter btn-block skinnyButton" data-location="eastern-southern-europe" onclick="applyLocationFilter('eastern-southern-europe')"><span class="pull-left">Eastern &amp; Southern</span></button>
-								<button class="btn btnFilter btn-block skinnyButton" data-location="uk" onclick="applyLocationFilter('uk')"><span class="pull-left">UK</span></button>
-							</div>
-							<button class="btn btnFilter btn-block skinnyButton" data-location="north-america" onclick="applyLocationFilter('north-america')"><span class="pull-left">North America</span></button>
-							<div class="btnFilterGroup" role="group" aria-label="North America regions">
-								<button class="btn btnFilter btn-block skinnyButton" data-location="usa" onclick="applyLocationFilter('usa')"><span class="pull-left">Mainland USA</span></button>
-							</div>
-							<button class="btn btnFilter btn-block skinnyButton" data-location="south-america" onclick="applyLocationFilter('south-america')"><span class="pull-left">South America</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-location="africa" onclick="applyLocationFilter('africa')"><span class="pull-left">Africa</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-location="asia" onclick="applyLocationFilter('asia')"><span class="pull-left">Asia &amp; Middle East</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-location="australasia" onclick="applyLocationFilter('australasia')"><span class="pull-left">Australasia</span></button>
-							<button class="btn btnFilter btn-block skinnyButton" data-location="online" onclick="applyLocationFilter('online')"><span class="pull-left">Online</span></button>
+					<details class="sidebar-collapse" id="location-filter-section">
+						<summary class="sidebar-title">Filter by location</summary>
+						<div id="locBtnContainer">
+							<div id="insideLocBtnContainer">
+								<button class="btn btnFilter btn-block skinnyButton activeFilter" data-location="" onclick="removeLocationFilter()"><span class="pull-left">All</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-location="europe" onclick="applyLocationFilter('europe')"><span class="pull-left">Europe</span></button>
+								<div class="btnFilterGroup" role="group" aria-label="Europe regions">
+									<button class="btn btnFilter btn-block skinnyButton" data-location="northern-europe" onclick="applyLocationFilter('northern-europe')"><span class="pull-left">Nordics</span></button>
+									<button class="btn btnFilter btn-block skinnyButton" data-location="western-europe" onclick="applyLocationFilter('western-europe')"><span class="pull-left">Western</span></button>
+									<button class="btn btnFilter btn-block skinnyButton" data-location="eastern-southern-europe" onclick="applyLocationFilter('eastern-southern-europe')"><span class="pull-left">Eastern &amp; Southern</span></button>
+									<button class="btn btnFilter btn-block skinnyButton" data-location="uk" onclick="applyLocationFilter('uk')"><span class="pull-left">UK</span></button>
+								</div>
+								<button class="btn btnFilter btn-block skinnyButton" data-location="north-america" onclick="applyLocationFilter('north-america')"><span class="pull-left">North America</span></button>
+								<div class="btnFilterGroup" role="group" aria-label="North America regions">
+									<button class="btn btnFilter btn-block skinnyButton" data-location="usa" onclick="applyLocationFilter('usa')"><span class="pull-left">Mainland USA</span></button>
+									<div class="btnFilterGroup" role="group" aria-label="Mainland USA regions">
+										<button class="btn btnFilter btn-block skinnyButton" data-location="western-usa" onclick="applyLocationFilter('western-usa')"><span class="pull-left">Western</span></button>
+										<button class="btn btnFilter btn-block skinnyButton" data-location="eastern-usa" onclick="applyLocationFilter('eastern-usa')"><span class="pull-left">Eastern</span></button>
+										<button class="btn btnFilter btn-block skinnyButton" data-location="central-usa" onclick="applyLocationFilter('central-usa')"><span class="pull-left">Central</span></button>
+										<button class="btn btnFilter btn-block skinnyButton" data-location="southern-usa" onclick="applyLocationFilter('southern-usa')"><span class="pull-left">Southern</span></button>
+									</div>
+								</div>
+								<button class="btn btnFilter btn-block skinnyButton" data-location="south-america" onclick="applyLocationFilter('south-america')"><span class="pull-left">South America</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-location="africa" onclick="applyLocationFilter('africa')"><span class="pull-left">Africa</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-location="asia" onclick="applyLocationFilter('asia')"><span class="pull-left">Asia &amp; Middle East</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-location="australasia" onclick="applyLocationFilter('australasia')"><span class="pull-left">Australasia</span></button>
+								<button class="btn btnFilter btn-block skinnyButton" data-location="online" onclick="applyLocationFilter('online')"><span class="pull-left">Online</span></button>
 
-							<!-- Location keys are defined in LOCATIONS in conference-database.js; also update the mobile menu -->
+								<!-- Location keys are defined in LOCATIONS in conference-database.js; also update the mobile menu -->
+							</div>
 						</div>
-					</div>
 					<label class="online-toggle disabled">
 						<input type="checkbox" class="online-checkbox" id="online-checkbox" disabled onchange="toggleOnlineEvents(this.checked)"> Show online events
 					</label>
 
+					</details>
 					<hr class="sidebar-hr" style="margin-top: 5px;">
 				</div>
 
