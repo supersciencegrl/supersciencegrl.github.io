@@ -125,10 +125,30 @@ a.table-link {
   text-decoration-color: navy;
 }
 
+.cancelled .column1::before {
+  content: "Cancelled: ";
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
 .postponed,
 .postponed-span {
   text-decoration: line-through;
   text-decoration-color: green;
+}
+
+.postponed .column1::before {
+  content: "Postponed to a later date: ";
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
 }
 
 .skinnyButton {
