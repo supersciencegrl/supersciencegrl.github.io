@@ -15,7 +15,7 @@ const LOCATIONS = {
 	"europe": {label: "Europe", classes: ["lWEur", "lNEur", "lEEur", ...UK_CLASSES]},
 	"northern-europe": {label: "Nordics", classes: ["lNEur"]},
 	"western-europe": {label: "Western Europe", classes: ["lWEur"]},
-	"eastern-southern-europe": {label: "Eastern & Southern Europe", classes: ["lEEur"]},
+	"central-eastern-europe": {label: "Central & Eastern Europe", classes: ["lEEur"]},
 	"uk": {label: "UK", classes: UK_CLASSES},
 	"north-america": {label: "North America", classes: ["lNA", ...USA_CLASSES]},
 	"usa": {label: "USA", classes: USA_CLASSES},
@@ -31,6 +31,7 @@ const LOCATIONS = {
 };
 // Old location keys, so existing links still work
 const LOCATION_ALIASES = {
+	"eastern-southern-europe": "central-eastern-europe",
 	"western-usa": "west-usa",
 	"central-usa": "midwest-usa",
 	"southern-usa": "south-usa",

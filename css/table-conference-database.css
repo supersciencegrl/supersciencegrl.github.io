@@ -292,13 +292,18 @@ a.table-link {
   transform: rotate(45deg);
 }
 
+/* Filter label: in normal flow above the table, aligned with it, so it can never end up behind the table */
 #filterLabel {
-  position: absolute;
-  left: 8%;
-  padding: 1em 0 0 0;
-  margin: 0;
-  width: 15%;
+  float: none;
+  width: auto;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1em 0 0.5em 0;
   font-weight: bold;
+  /* No gap when there is no filter (desktop shows nothing) */
+}
+#filterLabel:empty {
+  padding: 0;
 }
 
 .menuSlide {
