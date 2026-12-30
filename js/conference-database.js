@@ -58,6 +58,33 @@ const TOPIC_SYNONYMS = {
 };
 
 /**
+* Topic labels shown in the "Filter:" line (must match the sidebar button text)
+*/
+const TOPIC_LABELS = {
+	"analytical": "Analytical",
+	"automation": "Automation",
+	"business": "Business",
+	"careers": "Careers",
+	"catalysis": "Catalysis",
+	"chembio": "Chemical biology",
+	"comp": "Computational/data",
+	"diversity": "Diversity",
+	"education": "Education/outreach",
+	"environment": "Environment/fuels",
+	"formulation": "Formulation/particle",
+	"history": "History/philosophy",
+	"inorganic": "Inorganic/nano",
+	"mat": "Materials/polymers",
+	"medchem": "Medicinal chemistry",
+	"pharm": "Pharma & new mods",
+	"physical": "Physical/phys org",
+	"process": "Process/engineering",
+	"policy": "Regulation/policy",
+	"safety": "Safety",
+	"synthesis": "Synthesis"
+};
+
+/**
 * Updates the display of prices based on which checkboxes are checked
 */
 function priceList() {
@@ -82,41 +109,18 @@ function priceList() {
 }
 
 /**
-* Removes cancelled and postponed events from a table based on user input
+* Shows or hides cancelled and postponed events.
+* With no filter applied, follows the checkbox; with a filter applied, always hides them.
 */
 function toggleCancelledEventVisibility() {
-	const cancelledOutput = document.getElementsByClassName("cancelled");
-	const postponedOutput = document.getElementsByClassName("postponed");
-	let i;
-	// If no filter is applied, show/hide events based on checkbox state
-	if (!(window.location.hash)) {
+	const isFiltered = Boolean(window.location.hash);
+	if (!isFiltered) {
 		cancelledCheckbox.disabled = false;
-		if (cancelledCheckbox.checked) {
-			for (i = 0; i < cancelledOutput.length; i++) {
-				cancelledOutput[i].style.display = "none";
-			}
-			for (i = 0; i < postponedOutput.length; i++) {
-				postponedOutput[i].style.display = "none";
-			}
-		}
-		else {
-			for (i = 0; i < cancelledOutput.length; i++) {
-				cancelledOutput[i].style.display = "table-row";
-			}
-			for (i = 0; i < postponedOutput.length; i++) {
-				postponedOutput[i].style.display = "table-row";
-			}
-		}
 	}
-	// Always hide cancelled/postponed events when filters are applied
-	else {
-		for (i = 0; i < cancelledOutput.length; i++) {
-			cancelledOutput[i].style.display = "none";
-		}
-		for (i = 0; i < postponedOutput.length; i++) {
-			postponedOutput[i].style.display = "none";
-		}
-	}
+	const hide = isFiltered || cancelledCheckbox.checked;
+	document.querySelectorAll(".cancelled, .postponed").forEach((row) => {
+		row.style.display = hide ? "none" : "table-row";
+	});
 }
 
 
@@ -242,7 +246,7 @@ function directLinkToSubset() {
 	const filterLabel = document.getElementById("filterLabel");
 	const labelParts = [];
 	if (topic) {
-		labelParts.push(topic);
+		labelParts.push(TOPIC_LABELS[topic] || topic);
 	}
 	if (location) {
 		labelParts.push(LOCATIONS[location].label + (includeOnline ? " + online" : ""));
