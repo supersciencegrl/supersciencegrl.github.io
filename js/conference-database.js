@@ -8,7 +8,9 @@ const filterHam = document.getElementById("filter-menu");
 * To add a region: add an entry here, plus a sidebar button and a mobile <option> in conferences.html.
 */
 const UK_CLASSES = ["lUK", "lLondon", "lNEng", "lMidlands", "lSEng", "lScotland", "lWales", "lNI"];
-const USA_CLASSES = ["lWUSA", "lEUSA", "lCUSA", "lSUSA"];
+// USA uses the four US Census Bureau regions (state lists are in the comment above the table in conferences.html):
+// lWUSA = West region, lCUSA = Midwest, lSUSA = South region, lEUSA = Northeast region
+const USA_CLASSES = ["lWUSA", "lCUSA", "lSUSA", "lEUSA"];
 const LOCATIONS = {
 	"europe": {label: "Europe", classes: ["lWEur", "lNEur", "lEEur", ...UK_CLASSES]},
 	"northern-europe": {label: "Nordics", classes: ["lNEur"]},
@@ -16,16 +18,23 @@ const LOCATIONS = {
 	"eastern-southern-europe": {label: "Eastern & Southern Europe", classes: ["lEEur"]},
 	"uk": {label: "UK", classes: UK_CLASSES},
 	"north-america": {label: "North America", classes: ["lNA", ...USA_CLASSES]},
-	"usa": {label: "Mainland USA", classes: USA_CLASSES},
-	"western-usa": {label: "Western USA", classes: ["lWUSA"]},
-	"eastern-usa": {label: "Eastern USA", classes: ["lEUSA"]},
-	"central-usa": {label: "Central USA", classes: ["lCUSA"]},
-	"southern-usa": {label: "Southern USA", classes: ["lSUSA"]},
+	"usa": {label: "USA", classes: USA_CLASSES},
+	"west-usa": {label: "USA West region", classes: ["lWUSA"]},
+	"midwest-usa": {label: "USA Midwest", classes: ["lCUSA"]},
+	"south-usa": {label: "USA South region", classes: ["lSUSA"]},
+	"northeast-usa": {label: "USA Northeast region", classes: ["lEUSA"]},
 	"south-america": {label: "South America", classes: ["lSA"]},
 	"africa": {label: "Africa", classes: ["lAfrica"]},
 	"asia": {label: "Asia & Middle East", classes: ["lAsia"]},
 	"australasia": {label: "Australasia", classes: ["lAus"]},
 	"online": {label: "Online", classes: ["lOnline"]}
+};
+// Old location keys, so existing links still work
+const LOCATION_ALIASES = {
+	"western-usa": "west-usa",
+	"central-usa": "midwest-usa",
+	"southern-usa": "south-usa",
+	"eastern-usa": "northeast-usa"
 };
 // Global events are shown whichever location is selected
 const GLOBAL_CLASS = "lGlobal";
@@ -129,6 +138,9 @@ function getFilterState() {
 			topic = part;
 		}
 	});
+	if (location in LOCATION_ALIASES) {
+		location = LOCATION_ALIASES[location];
+	}
 	if (!(location in LOCATIONS)) {
 		location = "";
 	}
